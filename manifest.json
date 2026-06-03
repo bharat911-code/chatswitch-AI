@@ -1,0 +1,40 @@
+{
+    "manifest_version": 3,
+    "name": "chatSwitch ai",
+    "description": "Move your chats effortlessly across ai platforms - break free from token/chat limits",
+    "version": "0.1",
+    "permissions": ["storage", "tabs"],
+    "host_permissions": [
+      "https://chatgpt.com/*",
+      "https://chat.openai.com/*",
+      "https://claude.ai/*",
+      "https://bolt.new/*",
+      "https://lovable.dev/*",
+      "https://v0.dev/*",
+      "https://www.perplexity.ai/*",
+      "https://perplexity.ai/*",
+      "https://labs.perplexity.ai/*"
+    ],
+    "content_scripts": [
+      {
+        "matches": [
+          "https://chatgpt.com/*",
+          "https://chat.openai.com/*",
+          "https://claude.ai/*",
+          "https://bolt.new/*",
+          "https://lovable.dev/*",
+          "https://v0.dev/*",
+          "https://www.perplexity.ai/*",
+          "https://perplexity.ai/*",
+          "https://labs.perplexity.ai/*"
+        ],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+      }
+    ],
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": "icon6o.png"
+    }
+}
+  

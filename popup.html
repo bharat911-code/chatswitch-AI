@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Capture Extension</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <!-- HEADER WITH PLATFORM TABS -->
+    <div class="header">
+        <div class="platform-icon recent active" data-platform="recent">Recents</div>
+        <div class="platform-icon chatgpt" data-platform="chatgpt"></div>
+        <div class="platform-icon claude" data-platform="claude"></div>
+        <div class="platform-icon perplexity" data-platform="perplexity"></div>
+        <div class="platform-icon bolt" data-platform="bolt"></div>
+        <div class="platform-icon lovable" data-platform="lovable"></div>
+        <div class="platform-icon v0" data-platform="v0"></div>
+        <button class="theme-toggle" id="themeToggle">🌙</button>
+    </div>
+
+    <!-- MAIN CONTENT AREA -->
+    <div class="content">
+        <!-- DETECTION BANNER -->
+        <div class="detection-banner" id="detectionBanner">
+            <div class="detection-text placeholder" id="detectionText">Select a chat from below to inject</div>
+            <button class="inject-btn" id="injectBtn" disabled>Select Chat</button>
+        </div>
+
+        <!-- CHAT CONTAINER -->
+        <div id="chatContainer">
+            <!-- Chat cards will be dynamically populated here -->
+        </div>
+
+        <!-- EMPTY STATE -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <div class="empty-icon">💬</div>
+            <div>No chats saved yet</div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html> 
